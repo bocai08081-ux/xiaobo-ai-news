@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-11-28T08:10:57Z",
-  "updatedLabel": "11/28 16:10",
+  "updatedAt": "2026-11-28T20:24:14Z",
+  "updatedLabel": "11/29 04:24",
   "people": [
     {
       "id": "tibo",
@@ -24,19 +24,19 @@
   ],
   "posts": [
     {
-      "id": "1343f7f3b4352e4c",
+      "id": "a75c04733c34b788",
       "personId": "musk",
-      "title": "马斯克有一则新动态，来自The Verge",
-      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自The Verge的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是The Verge。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
+      "summary": "钛媒体报道了这件事：【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器。",
+      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8221485.html",
       "linkLabel": "查看原文",
-      "timeLabel": "11/26 01:44",
-      "publishedAt": "2026-11-25T17:44:51Z",
+      "timeLabel": "11/28 18:37",
+      "publishedAt": "2026-11-28T10:37:58Z",
       "tags": [
-        "AI 模型",
+        "英伟达",
         "转述"
       ],
       "pinned": false
