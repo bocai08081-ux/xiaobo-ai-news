@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-11-28T20:24:14Z",
-  "updatedLabel": "11/29 04:24",
+  "updatedAt": "2026-11-29T07:45:35Z",
+  "updatedLabel": "11/29 15:45",
   "people": [
     {
       "id": "tibo",
@@ -24,19 +24,37 @@
   ],
   "posts": [
     {
-      "id": "a75c04733c34b788",
+      "id": "790d3a753bac208b",
       "personId": "musk",
-      "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-      "summary": "钛媒体报道了这件事：【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器。",
-      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "钛媒体",
-      "sourceUrl": "https://tmtpost.com/8221485.html",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+      "summary": "36氪报道了这件事：刚刚，A社否认「投毒AI研究」：恩…Claude会犯错。",
+      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://36kr.com/p/4090268849682819?f=rss",
       "linkLabel": "查看原文",
-      "timeLabel": "11/28 18:37",
-      "publishedAt": "2026-11-28T10:37:58Z",
+      "timeLabel": "11/29 15:30",
+      "publishedAt": "2026-11-29T07:30:56Z",
       "tags": [
-        "英伟达",
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "ca192da6232daf1b",
+      "personId": "musk",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "summary": "量子位报道了这件事：刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错。",
+      "context": "上文来自量子位的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是量子位。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "量子位",
+      "sourceUrl": "https://qbitai.com/2026/11/513611.html",
+      "linkLabel": "查看原文",
+      "timeLabel": "11/29 11:30",
+      "publishedAt": "2026-11-29T03:30:12Z",
+      "tags": [
+        "AI 模型",
         "转述"
       ],
       "pinned": false
