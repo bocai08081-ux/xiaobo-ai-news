@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-04T08:05:30Z",
-  "updatedLabel": "12/04 16:05",
+  "updatedAt": "2026-12-04T21:02:48Z",
+  "updatedLabel": "12/05 05:02",
   "people": [
     {
       "id": "tibo",
@@ -24,17 +24,17 @@
   ],
   "posts": [
     {
-      "id": "fc1ba7ee9ec80d45",
-      "personId": "musk",
-      "title": "特斯拉机器人明年交付，目标年产百万台，马斯克：全球没对手",
-      "summary": "36氪报道了这件事：特斯拉机器人明年交付，目标年产百万台，马斯克：全球没对手。",
-      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "36氪",
-      "sourceUrl": "https://36kr.com/p/4097562911835394?f=rss",
+      "id": "c9a187e1339f965e",
+      "personId": "trump",
+      "title": "特朗普有一则新动态，来自The Verge",
+      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「Trump is flip-flopping on Jensen Huang — or is he?」。先把它当成今天要核对的结论，细节以原文为准。",
+      "context": "上文来自The Verge的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是The Verge。只因为标题或摘要提到了特朗普，才收进人物动态。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "linkLabel": "查看原文",
-      "timeLabel": "12/04 15:22",
-      "publishedAt": "2026-12-04T07:22:16Z",
+      "timeLabel": "12/05 02:45",
+      "publishedAt": "2026-12-04T18:45:03Z",
       "tags": [
         "AI 模型",
         "转述"
@@ -42,35 +42,17 @@
       "pinned": false
     },
     {
-      "id": "7598614ee9a066fc",
+      "id": "d50061fe6b71017e",
       "personId": "musk",
-      "title": "奥特曼马斯克握手言和，Grok Build重获全系GPT-6",
-      "summary": "36氪报道了这件事：奥特曼马斯克握手言和，Grok Build重获全系GPT-6。",
-      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "36氪",
-      "sourceUrl": "https://36kr.com/p/4097398517941506?f=rss",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "summary": "量子位报道了这件事：奥特曼马斯克握手言和！Grok Build重获全系GPT-6。",
+      "context": "上文来自量子位的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是量子位。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "量子位",
+      "sourceUrl": "https://qbitai.com/2026/12/515018.html",
       "linkLabel": "查看原文",
-      "timeLabel": "12/04 15:14",
-      "publishedAt": "2026-12-04T07:14:42Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "709c7f0ed25f4059",
-      "personId": "musk",
-      "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
-      "summary": "要闻提示 1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完 2.DeepSeek发布AI系统性风险管理政策 3.微信正式适配iPhone Duo！",
-      "context": "上文来自雷峰网的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是雷峰网。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "雷峰网",
-      "sourceUrl": "https://leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/04 10:12",
-      "publishedAt": "2026-12-04T02:12:00Z",
+      "timeLabel": "12/04 14:37",
+      "publishedAt": "2026-12-04T06:37:47Z",
       "tags": [
         "AI 模型",
         "转述"
@@ -109,42 +91,6 @@
       "publishedAt": "2026-12-03T15:48:02Z",
       "tags": [
         "英伟达",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "3c42a1f5b3571812",
-      "personId": "musk",
-      "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",
-      "summary": "要闻提示 1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 2.抛弃英伟达！",
-      "context": "上文来自雷峰网的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是雷峰网。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "雷峰网",
-      "sourceUrl": "https://leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/03 18:55",
-      "publishedAt": "2026-12-03T10:55:00Z",
-      "tags": [
-        "英伟达",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "8f62c0a482d22ee3",
-      "personId": "musk",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "summary": "人类不在，AI先替老马小播（ber）一会儿～。",
-      "context": "上文来自量子位的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是量子位。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "量子位",
-      "sourceUrl": "https://qbitai.com/2026/12/514522.html",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/02 21:14",
-      "publishedAt": "2026-12-02T13:14:04Z",
-      "tags": [
-        "AI 模型",
         "转述"
       ],
       "pinned": false
