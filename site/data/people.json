@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-05T08:08:25Z",
-  "updatedLabel": "12/05 16:08",
+  "updatedAt": "2026-12-05T20:44:38Z",
+  "updatedLabel": "12/06 04:44",
   "people": [
     {
       "id": "tibo",
@@ -71,24 +71,6 @@
       "linkLabel": "查看原文",
       "timeLabel": "12/05 02:45",
       "publishedAt": "2026-12-04T18:45:03Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "d50061fe6b71017e",
-      "personId": "musk",
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "summary": "量子位报道了这件事：奥特曼马斯克握手言和！Grok Build重获全系GPT-6。",
-      "context": "上文来自量子位的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是量子位。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "量子位",
-      "sourceUrl": "https://qbitai.com/2026/12/515018.html",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/04 14:37",
-      "publishedAt": "2026-12-04T06:37:47Z",
       "tags": [
         "AI 模型",
         "转述"
