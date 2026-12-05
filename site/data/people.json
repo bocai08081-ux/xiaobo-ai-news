@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-04T21:02:48Z",
-  "updatedLabel": "12/05 05:02",
+  "updatedAt": "2026-12-05T08:08:25Z",
+  "updatedLabel": "12/05 16:08",
   "people": [
     {
       "id": "tibo",
@@ -23,6 +23,42 @@
     }
   ],
   "posts": [
+    {
+      "id": "09cf9d7ee8372584",
+      "personId": "musk",
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产。",
+      "context": "上文来自爱范儿的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是爱范儿。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "爱范儿",
+      "sourceUrl": "https://ifanr.com/1698837",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/05 08:28",
+      "publishedAt": "2026-12-05T00:28:37Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "eaa1224026cf9f3b",
+      "personId": "trump",
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "summary": "极客公园报道了这件事：传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道。",
+      "context": "上文来自极客公园的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是极客公园。只因为标题或摘要提到了特朗普，才收进人物动态。",
+      "sourceName": "极客公园",
+      "sourceUrl": "http://geekpark.net/news/374930",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/05 08:10",
+      "publishedAt": "2026-12-05T00:10:10Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
     {
       "id": "c9a187e1339f965e",
       "personId": "trump",
@@ -71,24 +107,6 @@
       "linkLabel": "查看原文",
       "timeLabel": "12/04 08:35",
       "publishedAt": "2026-12-04T00:35:52Z",
-      "tags": [
-        "英伟达",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "3b89e611a996b5f1",
-      "personId": "trump",
-      "title": "特朗普有一则新动态，来自TechCrunch",
-      "summary": "TechCrunch报道了与英伟达有关的新动态，原文标题是「Warren tears into Nvidia’s Huang over China chip sales and Trump ties」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自TechCrunch的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是TechCrunch。只因为标题或摘要提到了特朗普，才收进人物动态。",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/03 23:48",
-      "publishedAt": "2026-12-03T15:48:02Z",
       "tags": [
         "英伟达",
         "转述"
