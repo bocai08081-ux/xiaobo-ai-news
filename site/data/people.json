@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-08T02:23:38Z",
-  "updatedLabel": "12/08 10:23",
+  "updatedAt": "2026-12-08T18:52:16Z",
+  "updatedLabel": "12/09 02:52",
   "people": [
     {
       "id": "tibo",
@@ -24,35 +24,35 @@
   ],
   "posts": [
     {
-      "id": "2062e6667f759e13",
+      "id": "6ca4dcd2df3ffd7d",
       "personId": "musk",
-      "title": "融资666亿，英伟达OpenAI，投了马斯克劲敌",
-      "summary": "这是该公司首次引入外部融资。",
-      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "36氪",
-      "sourceUrl": "https://36kr.com/p/4102913786496518?f=rss",
+      "title": "马斯克有一则新动态，来自The Verge",
+      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「The Verge’s 2026 in review」。先把它当成今天要核对的结论，细节以原文为准。",
+      "context": "上文来自The Verge的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是The Verge。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
       "linkLabel": "查看原文",
-      "timeLabel": "12/08 10:07",
-      "publishedAt": "2026-12-08T02:07:15Z",
+      "timeLabel": "12/08 21:35",
+      "publishedAt": "2026-12-08T13:35:49Z",
       "tags": [
-        "英伟达",
+        "AI 模型",
         "转述"
       ],
       "pinned": false
     },
     {
-      "id": "26f942502279167b",
+      "id": "858dd5a4cd423f81",
       "personId": "musk",
-      "title": "不会编程的小伙做了款AI游戏，还惊动了马斯克？",
-      "summary": "AI消灭的是技术门槛，不是商业竞争。",
-      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "钛媒体",
-      "sourceUrl": "https://tmtpost.com/8231769.html",
+      "title": "马斯克有一则新动态，来自The Verge",
+      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「New York Times sues SpaceX over Grok copyright infringement」。先把它当成今天要核对的结论，细节以原文为准。",
+      "context": "上文来自The Verge的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是The Verge。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
       "linkLabel": "查看原文",
-      "timeLabel": "12/08 09:32",
-      "publishedAt": "2026-12-08T01:32:04Z",
+      "timeLabel": "12/08 19:35",
+      "publishedAt": "2026-12-08T11:35:34Z",
       "tags": [
         "AI 模型",
         "转述"
