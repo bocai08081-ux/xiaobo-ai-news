@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-07T08:41:24Z",
-  "updatedLabel": "12/07 16:41",
+  "updatedAt": "2026-12-08T02:23:38Z",
+  "updatedLabel": "12/08 10:23",
   "people": [
     {
       "id": "tibo",
@@ -24,6 +24,60 @@
   ],
   "posts": [
     {
+      "id": "2062e6667f759e13",
+      "personId": "musk",
+      "title": "融资666亿，英伟达OpenAI，投了马斯克劲敌",
+      "summary": "这是该公司首次引入外部融资。",
+      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://36kr.com/p/4102913786496518?f=rss",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/08 10:07",
+      "publishedAt": "2026-12-08T02:07:15Z",
+      "tags": [
+        "英伟达",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "26f942502279167b",
+      "personId": "musk",
+      "title": "不会编程的小伙做了款AI游戏，还惊动了马斯克？",
+      "summary": "AI消灭的是技术门槛，不是商业竞争。",
+      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8231769.html",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/08 09:32",
+      "publishedAt": "2026-12-08T01:32:04Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "3d2ec5dac96aec01",
+      "personId": "musk",
+      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+      "summary": "极客公园报道了这件事：SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道。",
+      "context": "上文来自极客公园的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是极客公园。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "极客公园",
+      "sourceUrl": "http://geekpark.net/news/375031",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/08 08:41",
+      "publishedAt": "2026-12-08T00:41:13Z",
+      "tags": [
+        "英伟达",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
       "id": "dda046b765bd50bf",
       "personId": "trump",
       "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
@@ -35,60 +89,6 @@
       "linkLabel": "查看原文",
       "timeLabel": "12/07 08:27",
       "publishedAt": "2026-12-07T00:27:55Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "09cf9d7ee8372584",
-      "personId": "musk",
-      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产。",
-      "context": "上文来自爱范儿的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是爱范儿。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "爱范儿",
-      "sourceUrl": "https://ifanr.com/1698837",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/05 08:28",
-      "publishedAt": "2026-12-05T00:28:37Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "eaa1224026cf9f3b",
-      "personId": "trump",
-      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
-      "summary": "极客公园报道了这件事：传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道。",
-      "context": "上文来自极客公园的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是极客公园。只因为标题或摘要提到了特朗普，才收进人物动态。",
-      "sourceName": "极客公园",
-      "sourceUrl": "http://geekpark.net/news/374930",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/05 08:10",
-      "publishedAt": "2026-12-05T00:10:10Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "c9a187e1339f965e",
-      "personId": "trump",
-      "title": "特朗普有一则新动态，来自The Verge",
-      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「Trump is flip-flopping on Jensen Huang — or is he?」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自The Verge的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是The Verge。只因为标题或摘要提到了特朗普，才收进人物动态。",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/05 02:45",
-      "publishedAt": "2026-12-04T18:45:03Z",
       "tags": [
         "AI 模型",
         "转述"
