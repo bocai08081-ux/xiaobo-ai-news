@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-10T03:25:52Z",
-  "updatedLabel": "12/10 11:25",
+  "updatedAt": "2026-12-10T23:13:49Z",
+  "updatedLabel": "12/11 07:13",
   "people": [
     {
       "id": "tibo",
@@ -22,60 +22,5 @@
       "initial": "特"
     }
   ],
-  "posts": [
-    {
-      "id": "ed006ea49ac255a6",
-      "personId": "musk",
-      "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万，可他房租都快交不起了",
-      "summary": "无经验者借AI做《Slotbound》首周销量破20万。",
-      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "36氪",
-      "sourceUrl": "https://36kr.com/p/4105748873086469?f=rss",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/10 10:40",
-      "publishedAt": "2026-12-10T02:40:43Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "9bf0a4241eae29a0",
-      "personId": "musk",
-      "title": "马斯克有一则新动态，来自Hacker News",
-      "summary": "Hacker News报道了与AI 模型有关的新动态，原文标题是「Musk's AI data center pollution visible from space: 69 turbines, 19x the limit」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自Hacker News的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是Hacker News。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/10 00:37",
-      "publishedAt": "2026-12-09T16:37:34Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "3d2ec5dac96aec01",
-      "personId": "musk",
-      "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
-      "summary": "极客公园报道了这件事：SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道。",
-      "context": "上文来自极客公园的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是极客公园。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "极客公园",
-      "sourceUrl": "http://geekpark.net/news/375031",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/08 08:41",
-      "publishedAt": "2026-12-08T00:41:13Z",
-      "tags": [
-        "英伟达",
-        "转述"
-      ],
-      "pinned": false
-    }
-  ]
+  "posts": []
 }
