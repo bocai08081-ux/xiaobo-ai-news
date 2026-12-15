@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-14T14:37:14Z",
-  "updatedLabel": "12/14 22:37",
+  "updatedAt": "2026-12-15T19:41:45Z",
+  "updatedLabel": "12/16 03:41",
   "people": [
     {
       "id": "tibo",
@@ -22,24 +22,5 @@
       "initial": "特"
     }
   ],
-  "posts": [
-    {
-      "id": "4fb9f78dc13a9dd7",
-      "personId": "musk",
-      "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万",
-      "summary": "AI时代，普通人做游戏究竟需要什么？",
-      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "钛媒体",
-      "sourceUrl": "https://tmtpost.com/8239630.html",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/14 16:44",
-      "publishedAt": "2026-12-14T08:44:27Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    }
-  ]
+  "posts": []
 }
