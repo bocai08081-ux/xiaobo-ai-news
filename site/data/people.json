@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-20T05:24:58Z",
-  "updatedLabel": "12/20 13:24",
+  "updatedAt": "2026-12-20T12:42:28Z",
+  "updatedLabel": "12/20 20:42",
   "people": [
     {
       "id": "tibo",
@@ -22,24 +22,5 @@
       "initial": "特"
     }
   ],
-  "posts": [
-    {
-      "id": "bfc8ed9ba3f6a3a5",
-      "personId": "musk",
-      "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
-      "summary": "要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 4.长安汽车：暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物…",
-      "context": "上文来自雷峰网的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是雷峰网。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "雷峰网",
-      "sourceUrl": "https://leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/18 18:48",
-      "publishedAt": "2026-12-18T10:48:00Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    }
-  ]
+  "posts": []
 }
