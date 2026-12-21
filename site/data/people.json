@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-20T12:42:28Z",
-  "updatedLabel": "12/20 20:42",
+  "updatedAt": "2026-12-21T05:58:06Z",
+  "updatedLabel": "12/21 13:58",
   "people": [
     {
       "id": "tibo",
@@ -22,5 +22,24 @@
       "initial": "特"
     }
   ],
-  "posts": []
+  "posts": [
+    {
+      "id": "3ee83ff0f93b7b4d",
+      "personId": "musk",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员。",
+      "context": "上文来自量子位的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是量子位。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "量子位",
+      "sourceUrl": "https://qbitai.com/2026/12/518024.html",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/20 20:47",
+      "publishedAt": "2026-12-20T12:47:42Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    }
+  ]
 }
