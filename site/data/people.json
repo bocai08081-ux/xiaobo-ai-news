@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-21T05:58:06Z",
-  "updatedLabel": "12/21 13:58",
+  "updatedAt": "2026-12-21T15:53:22Z",
+  "updatedLabel": "12/21 23:53",
   "people": [
     {
       "id": "tibo",
@@ -23,6 +23,60 @@
     }
   ],
   "posts": [
+    {
+      "id": "5d71df48acc76e06",
+      "personId": "musk",
+      "title": "马斯克有一则新动态，来自The Verge",
+      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI」。先把它当成今天要核对的结论，细节以原文为准。",
+      "context": "上文来自The Verge的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是The Verge。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/21 23:00",
+      "publishedAt": "2026-12-21T15:00:00Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "362360bb75694b65",
+      "personId": "musk",
+      "title": "马斯克活该被骂，训练AI产生的污染，连卫星都看到了",
+      "summary": "这座发电厂的氮氧化物排放量约为预期排放量的19倍。",
+      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://36kr.com/p/4121925197352960?f=rss",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/21 21:24",
+      "publishedAt": "2026-12-21T13:24:19Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "9f6436a280112473",
+      "personId": "trump",
+      "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "summary": "要闻提示 1.特朗普：芯片是中国制造的，不卖中国很荒唐 2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器 3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣” 4.辞任岚图汽车董事长仅一周！",
+      "context": "上文来自雷峰网的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是雷峰网。只因为标题或摘要提到了特朗普，才收进人物动态。",
+      "sourceName": "雷峰网",
+      "sourceUrl": "https://leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/21 19:15",
+      "publishedAt": "2026-12-21T11:15:00Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
     {
       "id": "3ee83ff0f93b7b4d",
       "personId": "musk",
