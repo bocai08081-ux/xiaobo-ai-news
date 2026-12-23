@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-23T06:20:53Z",
-  "updatedLabel": "12/23 14:20",
+  "updatedAt": "2026-12-23T14:07:53Z",
+  "updatedLabel": "12/23 22:07",
   "people": [
     {
       "id": "tibo",
@@ -37,24 +37,6 @@
       "publishedAt": "2026-12-21T23:05:26Z",
       "tags": [
         "英伟达",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "5d71df48acc76e06",
-      "personId": "musk",
-      "title": "马斯克有一则新动态，来自The Verge",
-      "summary": "The Verge报道了与AI 模型有关的新动态，原文标题是「Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自The Verge的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是The Verge。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/21 23:00",
-      "publishedAt": "2026-12-21T15:00:00Z",
-      "tags": [
-        "AI 模型",
         "转述"
       ],
       "pinned": false
