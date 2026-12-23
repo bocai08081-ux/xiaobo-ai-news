@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-22T19:30:37Z",
-  "updatedLabel": "12/23 03:30",
+  "updatedAt": "2026-12-23T06:20:53Z",
+  "updatedLabel": "12/23 14:20",
   "people": [
     {
       "id": "tibo",
@@ -23,24 +23,6 @@
     }
   ],
   "posts": [
-    {
-      "id": "407c93f83ce1e552",
-      "personId": "musk",
-      "title": "马斯克有一则新动态，来自Hacker News",
-      "summary": "Hacker News报道了与AI 模型有关的新动态，原文标题是「Mistral's Mensch joins Musk and LeCun against Anthropic's research block」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自Hacker News的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是Hacker News。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/23 01:47",
-      "publishedAt": "2026-12-22T17:47:42Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
     {
       "id": "fac3ad5b6d622f06",
       "personId": "trump",
