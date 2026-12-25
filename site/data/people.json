@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-24T14:13:50Z",
-  "updatedLabel": "12/24 22:13",
+  "updatedAt": "2026-12-25T06:36:55Z",
+  "updatedLabel": "12/25 14:36",
   "people": [
     {
       "id": "tibo",
@@ -22,24 +22,5 @@
       "initial": "特"
     }
   ],
-  "posts": [
-    {
-      "id": "d2de2ee70817e9db",
-      "personId": "trump",
-      "title": "特朗普有一则新动态，来自Hacker News",
-      "summary": "Hacker News报道了与AI 模型有关的新动态，原文标题是「SEC pressed Anthropic to comply with Trump's order renaming AI to SI」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自Hacker News的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是Hacker News。只因为标题或摘要提到了特朗普，才收进人物动态。",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/24 10:00",
-      "publishedAt": "2026-12-24T02:00:04Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    }
-  ]
+  "posts": []
 }
