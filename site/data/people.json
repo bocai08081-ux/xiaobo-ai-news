@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-30T06:56:15Z",
-  "updatedLabel": "12/30 14:56",
+  "updatedAt": "2026-12-30T23:34:18Z",
+  "updatedLabel": "12/31 07:34",
   "people": [
     {
       "id": "tibo",
@@ -24,17 +24,53 @@
   ],
   "posts": [
     {
-      "id": "5490a29e56cbe9ce",
-      "personId": "trump",
-      "title": "特朗普有一则新动态，来自Hacker News",
-      "summary": "Hacker News报道了与AI 模型有关的新动态，原文标题是「Tech Prediction: Trump-Cuba War, IRS Hacking, OpenAI IPO, Pentagon Alien Reveal」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自Hacker News的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是Hacker News。只因为标题或摘要提到了特朗普，才收进人物动态。",
+      "id": "d3bf7d9d1c89402b",
+      "personId": "musk",
+      "title": "马斯克有一则新动态，来自Hacker News",
+      "summary": "Hacker News报道了与AI 模型有关的新动态，原文标题是「Elon Musk on Relationship with Anthropic」。先把它当成今天要核对的结论，细节以原文为准。",
+      "context": "这条链到本人的公开帖子。帖子本身可能很短，卡片里的说明是编辑补上的上下文，不是帖子原文。",
+      "sourceNote": "原帖来自 @elonmusk。卡片标题和说明是中文整理，时间已换算成北京时间。",
       "sourceName": "Hacker News",
-      "sourceUrl": "https://ibtimes.sg/claude-opus-5-6-predicts-2027-viral-video-trump-cuba-war-ai-hackers-breaching-irs-openai-ipo-98213",
+      "sourceUrl": "https://twitter.com/elonmusk/status/2138338069463912780",
+      "linkLabel": "查看原帖",
+      "timeLabel": "12/31 03:34",
+      "publishedAt": "2026-12-30T19:34:50Z",
+      "tags": [
+        "AI 模型",
+        "原帖"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "49c312667cd9e4e3",
+      "personId": "musk",
+      "title": "马斯克有一则新动态，来自Hacker News",
+      "summary": "Hacker News报道了与AI 模型有关的新动态，原文标题是「SpaceX used Anthropic AI to train Grok」。先把它当成今天要核对的结论，细节以原文为准。",
+      "context": "上文来自Hacker News的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是Hacker News。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "linkLabel": "查看原文",
-      "timeLabel": "12/30 13:04",
-      "publishedAt": "2026-12-30T05:04:45Z",
+      "timeLabel": "12/31 02:09",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "tags": [
+        "AI 模型",
+        "转述"
+      ],
+      "pinned": false
+    },
+    {
+      "id": "517c0fb49e5f27ff",
+      "personId": "musk",
+      "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
+      "summary": "NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌创新实验室Google X的创始人、自动驾驶之父Sebastian Thrun；投资于埃隆·马斯克旗下特斯拉和SpaceX的知名风险投资人Steve Jurvetson；以及哥伦比亚大学法学教授、以…",
+      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8258506.html",
+      "linkLabel": "查看原文",
+      "timeLabel": "12/30 22:18",
+      "publishedAt": "2026-12-30T14:18:18Z",
       "tags": [
         "AI 模型",
         "转述"
@@ -53,24 +89,6 @@
       "linkLabel": "查看原文",
       "timeLabel": "12/28 23:13",
       "publishedAt": "2026-12-28T15:13:10Z",
-      "tags": [
-        "AI 模型",
-        "转述"
-      ],
-      "pinned": false
-    },
-    {
-      "id": "d8e8d9067c217c4c",
-      "personId": "trump",
-      "title": "特朗普有一则新动态，来自TechCrunch",
-      "summary": "TechCrunch报道了与AI 模型有关的新动态，原文标题是「Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’」。先把它当成今天要核对的结论，细节以原文为准。",
-      "context": "上文来自TechCrunch的公开报道，不是 @realDonaldTrump 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是TechCrunch。只因为标题或摘要提到了特朗普，才收进人物动态。",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "linkLabel": "查看原文",
-      "timeLabel": "12/28 06:15",
-      "publishedAt": "2026-12-27T22:15:00Z",
       "tags": [
         "AI 模型",
         "转述"
