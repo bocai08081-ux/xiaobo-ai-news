@@ -1,7 +1,7 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2027-01-01T20:11:18Z",
-  "updatedLabel": "01/02 04:11",
+  "updatedAt": "2027-01-02T06:52:54Z",
+  "updatedLabel": "01/02 14:52",
   "people": [
     {
       "id": "tibo",
@@ -24,17 +24,17 @@
   ],
   "posts": [
     {
-      "id": "bb4703cb31c2532d",
+      "id": "ef0ce5744bc1481a",
       "personId": "musk",
-      "title": "马斯克和杨立昆吵了三天：AI 都能替人类审稿了，文凭和论文还有用吗？",
-      "summary": "为什么今天打开招聘软件，HR 还是第一眼先看你的学校、文凭、头衔和论文数量？",
-      "context": "上文来自36氪的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
-      "sourceNote": "来源是36氪。只因为标题或摘要提到了马斯克，才收进人物动态。",
-      "sourceName": "36氪",
-      "sourceUrl": "https://36kr.com/p/4136059412702722?f=rss",
+      "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+      "summary": "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。",
+      "context": "上文来自钛媒体的公开报道，不是 @elonmusk 的原帖。转述会漏掉语气和后续回复，不能单独当成本人发言。",
+      "sourceNote": "来源是钛媒体。只因为标题或摘要提到了马斯克，才收进人物动态。",
+      "sourceName": "钛媒体",
+      "sourceUrl": "https://tmtpost.com/8260200.html",
       "linkLabel": "查看原文",
-      "timeLabel": "12/31 20:55",
-      "publishedAt": "2026-12-31T12:55:29Z",
+      "timeLabel": "01/02 09:52",
+      "publishedAt": "2027-01-02T01:52:13Z",
       "tags": [
         "AI 模型",
         "转述"
